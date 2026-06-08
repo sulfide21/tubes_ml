@@ -1,0 +1,62 @@
+{
+  "bottle": [
+    "mse",
+    "mean"
+  ],
+  "cable": [
+    "mse",
+    "max"
+  ],
+  "capsule": [
+    "mse",
+    "mean"
+  ],
+  "carpet": [
+    "mse",
+    "max"
+  ],
+  "grid": [
+    "mse",
+    "max"
+  ],
+  "hazelnut": [
+    "mse",
+    "mean"
+  ],
+  "leather": [
+    "ssim",
+    "max"
+  ],
+  "metal_nut": [
+    "mse",
+    "mean"
+  ],
+  "pill": [
+    "mse",
+    "mean"
+  ],
+  "screw": [
+    "mse",
+    "mean"
+  ],
+  "tile": [
+    "mse",
+    "max"
+  ],
+  "toothbrush": [
+    "ssim",
+    "mean"
+  ],
+  "transistor": [
+    "mse",
+    "mean"
+  ],
+  "wood": [
+    "mse",
+    "max"
+  ],
+  "zipper": [
+    "mse",
+    "mean"
+  ]
+}

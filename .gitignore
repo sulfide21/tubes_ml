@@ -1,0 +1,22 @@
+# --- Virtual environment (rebuild from requirements.txt instead) ---
+venv/
+
+# --- Dataset: ~5 GB, download separately (see README) ---
+mvtec_anomaly_detection/
+*.tar.xz
+
+# --- Third-party reference clones (not part of this pipeline) ---
+reference/
+
+# --- Practice project (excluded from this handoff) ---
+practice_fashion/
+
+# --- Local tooling / caches ---
+.claude/
+__pycache__/
+*.pyc
+
+# --- Orphaned / stray artifacts ---
+autoencoder_bottle.pth
+reconstructions.png
+scores_histogram.png
